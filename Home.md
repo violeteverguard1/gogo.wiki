@@ -8,7 +8,7 @@ theres p here
 ![images](https://github.com/violeteverguard1/gogo/assets/155861486/128cd8ba-db1e-4a68-8a55-6fb3ce50624d)
 ![images](https://github.com/violeteverguard1/gogo/assets/155861486/cfba97f1-55ac-4c91-905e-d4585c56c46a)
 ![6](https://github.com/violeteverguard1/gogo/assets/155861486/14fef825-5009-469e-851d-490c4f4c691a)
-![(m=qH3V4WYbeGNdHgaaaa)(mh=N2m4FN6YbhgI0uQX)0](https://github.com/violeteverguard1/gogo/assets/155861486/ed2479e2-0462-4ec4-b909-3cae7b40fd8f)
+![(m=qH3V4WYbeGNdHgaaaa)(mh=N2m4FN6YbhgI0uQX)0]
 ![images](https://github.com/violeteverguard1/gogo/assets/155861486/ed56fc3c-1a52-4790-af08-9dc4d9f1ee16)
 ![download](https://github.com/violeteverguard1/gogo/assets/155861486/8f64dfab-fddc-43e7-a407-2bfbe75df960)
 ![download](https://github.com/violeteverguard1/gogo/assets/155861486/d79fcd95-8361-43c9-bed6-98e90d4e87ce)
